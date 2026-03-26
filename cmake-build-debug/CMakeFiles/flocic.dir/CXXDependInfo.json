@@ -1,0 +1,18 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"dir-cur-bld" : "D:/Desktop/MM/flocic/cmake-build-debug",
+	"dir-cur-src" : "D:/Desktop/MM/flocic",
+	"dir-top-bld" : "D:/Desktop/MM/flocic/cmake-build-debug",
+	"dir-top-src" : "D:/Desktop/MM/flocic",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "D:/Desktop/MM/flocic/cmake-build-debug/CMakeFiles/flocic.dir"
+}
